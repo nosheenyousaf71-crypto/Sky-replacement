@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+# Photos, masks aur results
+*.jpg
+*.jpeg
+*.png
+*.zip
+results/
+
+# Model files
+*.onnx
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.ckpt
